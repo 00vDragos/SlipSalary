@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="9dc40c8e-9153-40be-8ca5-7b2dd1fb3d38" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/SlipSalary.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Dockerfile" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/db/base.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/db/session.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/init_db.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/models/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/models/bonus.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/models/employee.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/models/salary.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/models/vacation.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/models/working_days.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/repositories/bonus_repo.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/repositories/employee_repo.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/repositories/salary_repo.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/repositories/vacation_repo.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/routes/aggregator.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/routes/bonus.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/routes/employees.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/routes/salary.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/routes/vacation.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/schemas/bonus.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/schemas/employee.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/schemas/salary.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/schemas/vacation.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/services/aggregator_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/services/bonus_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/services/employee_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/services/pdf_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/services/salary_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/services/vacation_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/utils/email_utils.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docker-compose.yml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8
+}</component>
+  <component name="ProjectId" id="34e4DUIGC00nBkAJUMH8J24rSYl" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.seed_data.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Endava/EndevLocal/PyCharm/SlipSalary&quot;
+  }
+}</component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-9f8e2b94138c-36ea0e71a18c-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-251.26094.141" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="9dc40c8e-9153-40be-8ca5-7b2dd1fb3d38" name="Changes" comment="" />
+      <created>1761560583998</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1761560583998</updated>
+    </task>
+    <servers />
+  </component>
+</project>
