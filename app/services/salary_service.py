@@ -6,7 +6,7 @@ from app.repositories.salary_repo import (create_salary,get_salary_for_month)
 from app.schemas.salary import SalaryCreate
 
 def add_salary(db: Session, salary_in: SalaryCreate):
-    # verificăm dacă deja există un salariu în acea lună
+    # verificam dacă deja există un salariu în acea luna
     existing = get_salary_for_month(
         db,
         employee_id=salary_in.employee_id,

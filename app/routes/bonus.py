@@ -11,6 +11,6 @@ router = APIRouter()
 def create_bonus(bonus_in: BonusCreate, db: Session = Depends(get_db)):
     return add_bonus(db, bonus_in)
 
-@router.get("/bonus", response_model=list[BonusOut])
+@router.get("/bonus", response_model=List[BonusOut])
 def read_all_bonuses(db: Session = Depends(get_db)):
     return get_all_bonuses(db)
